@@ -66,39 +66,6 @@ jaga-data-amanah/
 
 `index.html` merupakan halaman utama website dan `README.md` berisi dokumentasi proyek.
 
-## Menjalankan Secara Lokal
-
-1. Clone atau unduh repository ini.
-2. Buka folder proyek.
-3. Buka file `index.html` menggunakan browser modern.
-
-Website dapat dijalankan langsung tanpa server lokal karena seluruh struktur, styling, dan script berada dalam satu file HTML.
-
-## Deployment dengan GitHub Pages
-
-1. Buat repository GitHub dan unggah `index.html` serta `README.md` ke direktori utama (*root*).
-2. Buka **Settings → Pages**.
-3. Pada bagian **Build and deployment**, pilih **Deploy from a branch**.
-4. Pilih branch `main` dan folder `/(root)`.
-5. Klik **Save** dan tunggu proses deployment selesai.
-6. Setelah aktif, website dapat diakses melalui alamat:
-
-   `https://USERNAME.github.io/NAMA-REPOSITORY/`
-
-Ganti `USERNAME` dan `NAMA-REPOSITORY` sesuai repository yang digunakan.
-
-## Penggunaan QR Code
-
-Setelah website berhasil dipublikasikan:
-
-1. Salin URL publik GitHub Pages.
-2. Buat QR Code menggunakan URL tersebut.
-3. Pindai QR Code menggunakan beberapa perangkat seluler.
-4. Pastikan halaman dapat dibuka, navigasi berfungsi, checklist dan kuis interaktif berjalan, serta tautan referensi dapat diakses.
-5. Gunakan QR Code yang telah diuji pada poster edukasi.
-
-**Penting:** gunakan URL publik website, bukan alamat file lokal seperti `file:///.../index.html`.
-
 ## Referensi
 
 - [Komdigi — Kenali Pencurian Data Pribadi](https://jdih.komdigi.go.id/infografis/view/21)
@@ -111,8 +78,6 @@ Tautan eksternal disediakan untuk membantu pembaca mempelajari materi lebih lanj
 ## Tim Pengembang
 
 - Alfin Cahya Putra Wibowo
-- Ahmad Nur Ihsan
-- Muhammad Gunawan
 
 **Universitas Pamulang**  
 Program Studi Teknik Informatika — S-1  
@@ -121,7 +86,3 @@ Proyek Pendidikan Agama Islam (PAI)
 ## Batasan Penggunaan
 
 Website ini merupakan media edukasi dan pengantar literasi digital. Kontennya tidak dimaksudkan sebagai nasihat hukum, konsultasi keamanan siber profesional, atau pengganti kebijakan keamanan dari penyedia layanan digital.
-
-## Lisensi
-
-Repository ini belum menetapkan lisensi perangkat lunak. Hak penggunaan, modifikasi, dan distribusi ulang mengikuti ketentuan pemilik proyek sampai file lisensi resmi ditambahkan.

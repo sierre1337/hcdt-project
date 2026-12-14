@@ -75,9 +75,9 @@ jaga-data-amanah/
 
 Tautan eksternal disediakan untuk membantu pembaca mempelajari materi lebih lanjut. Ketersediaan dan isi halaman eksternal mengikuti pengelola masing-masing situs.
 
-## Tim Pengembang
+## Developer
 
-- Alfin Cahya Putra Wibowo
+Alfin Cahya Putra Wibowo
 
 **Universitas Pamulang**  
 Program Studi Teknik Informatika — S-1  
